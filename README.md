@@ -1,4 +1,4 @@
-# FusionCV
+
 
 **Next-Generation GPU-Accelerated Computer Vision with Advanced Kernel Fusion**
 
